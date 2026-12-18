@@ -361,7 +361,7 @@ details p,details li{font-size:15.5px}
 #dev{background:var(--field);color:#fff}
 #dev .sec-head p{color:#b9cfcd}
 .proj{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,4vw,56px);align-items:start;padding:clamp(32px,4vw,48px) 0;border-top:1px solid #ffffff1f}
-@media(max-width:900px){.proj{grid-template-columns:1fr}.proj .art{order:-1}}
+@media(max-width:900px){.proj{grid-template-columns:1fr}.proj .art,.proj .sg{order:-1}}
 .proj h3{font-size:clamp(30px,3.6vw,42px);margin:6px 0 12px}
 .proj .when{color:#9fbab8}
 .proj p{color:#d4e3e1}
@@ -470,15 +470,17 @@ details p,details li{font-size:15.5px}
         </ul>
         <ul class="chips"><li>Unity 6, C#</li><li>Netcode for GameObjects</li><li>Steamworks</li><li>URP, Cinemachine</li><li>Solo project</li></ul>
       </div>
-      <div class="art" aria-hidden="true">
-        <svg viewBox="0 0 440 300" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1e6f86"/><stop offset="1" stop-color="#0a2a36"/></linearGradient></defs><rect width="440" height="300" fill="url(#sea)"/>
-        <g fill="#ffffff" opacity=".07"><path d="M60 0l40 300h30L80 0z"/><path d="M220 0l30 300h24L236 0z"/><path d="M330 0l50 300h26L350 0z"/></g>
-        <path d="M0 262 Q60 236 120 252 T240 246 T360 256 T440 244 V300 H0Z" fill="#0b2129"/>
-        <g fill="#2f6b55"><path d="M40 262 q-8 -40 6 -80 q10 30 -2 80z"/><path d="M58 262 q6 -54 -6 -96 q20 34 14 96z"/><path d="M392 252 q-10 -46 8 -90 q10 40 0 90z"/></g>
-        <g id="fish"></g>
-        <g transform="translate(300 222)"><ellipse cx="0" cy="22" rx="30" ry="6" fill="#06161c" opacity=".5"/><path d="M-22 4 q0 -30 22 -30 q22 0 22 30 q-4 14 -22 14 q-18 0 -22 -14z" fill="#e0855a"/><g stroke="#e0855a" stroke-width="6" stroke-linecap="round" fill="none"><path d="M-16 14 q-10 10 -4 20"/><path d="M-6 16 q-4 12 4 18"/><path d="M6 16 q4 12 -4 18"/><path d="M16 14 q10 10 4 20"/></g><circle cx="-8" cy="-2" r="4" fill="#fff"/><circle cx="8" cy="-2" r="4" fill="#fff"/><circle cx="-7" cy="-2" r="2" fill="#0a2a36"/><circle cx="9" cy="-2" r="2" fill="#0a2a36"/></g>
-        <g transform="translate(96 70) rotate(-12)"><path d="M0 0 q14 -8 34 0 q-14 8 -34 0z" fill="#d7e8ee"/><path d="M34 0 l12 -7 v14z" fill="#d7e8ee"/><path d="M-4 0 q-10 -3 -14 4 M-4 2 q-8 4 -12 10" stroke="#d7e8ee" stroke-width="3" fill="none"/></g>
-        </svg>
+      <div class="sg" id="sardinesGal">
+        <div class="art"><img src="img/sardines-keyart.jpg" alt="Sardines key art: the game logo, with an octopus as the letter I, over a school of sardines in which one is a disguised octopus" width="1232" height="693"></div>
+        <p class="sg-cap" aria-live="polite">Key art for the Steam page</p>
+        <div class="sg-row" role="group" aria-label="Sardines images">
+          <button type="button" aria-pressed="true" aria-label="Show image: Key art for the Steam page" data-src="img/sardines-keyart.jpg" data-cap="Key art for the Steam page" data-alt="Sardines key art: the game logo, with an octopus as the letter I, over a school of sardines in which one is a disguised octopus"><img src="img/sardines-keyart-sm.jpg" alt="" width="240" height="135"></button>
+          <button type="button" aria-pressed="false" aria-label="Show image: A squid passing a group of turtles" data-src="img/sardines-turtles.jpg" data-cap="A squid passing a group of turtles" data-alt="Gameplay: a blue squid swims past a group of green turtles above a sandy reef floor"><img src="img/sardines-turtles-sm.jpg" alt="" width="240" height="135"></button>
+          <button type="button" aria-pressed="false" aria-label="Show image: Hiding among the jellyfish while a squid searches nearby" data-src="img/sardines-jellyfish.jpg" data-cap="Hiding among the jellyfish while a squid searches nearby" data-alt="Gameplay: four hidden players within a group of jellyfish as a squid swims close by"><img src="img/sardines-jellyfish-sm.jpg" alt="" width="240" height="135"></button>
+          <button type="button" aria-pressed="false" aria-label="Show image: A shark closing in on a squid" data-src="img/sardines-shark.jpg" data-cap="A shark closing in on a squid" data-alt="Gameplay: a hammerhead shark swims straight at the player, with the warning: It's coming for you! Swim!"><img src="img/sardines-shark-sm.jpg" alt="" width="240" height="135"></button>
+          <button type="button" aria-pressed="false" aria-label="Show image: A generated reef with sardines, jellyfish and turtles" data-src="img/sardines-reef.jpg" data-cap="A generated reef with sardines, jellyfish and turtles" data-alt="Gameplay: an open reef with sardines, jellyfish and turtles between coral walls"><img src="img/sardines-reef-sm.jpg" alt="" width="240" height="135"></button>
+          <button type="button" aria-pressed="false" aria-label="Show image: The lobby, with the match settings board" data-src="img/sardines-lobby.jpg" data-cap="The lobby, with the match settings board" data-alt="Gameplay: squids gather in the underwater lobby beside a game settings board"><img src="img/sardines-lobby-sm.jpg" alt="" width="240" height="135"></button>
+        </div>
       </div>
       <div class="gdd-wrap">
       <div class="gdd-bar">
@@ -985,7 +987,17 @@ footer a{color:#d6e4e3}
 @media (prefers-reduced-motion:reduce){#sardines .bubbles i{display:none}}
 #sardines h3{font-family:"Baloo 2","Chakra Petch",sans-serif;font-weight:800;font-size:clamp(38px,4.6vw,54px);letter-spacing:-.01em}
 #sardines .pill{background:#bfeaff22;color:#bfeaff}
-#sardines .art{border-radius:32px;box-shadow:0 30px 60px -30px #000}
+#sardines .art{border-radius:32px;box-shadow:0 30px 60px -30px #000;aspect-ratio:16/9}
+#sardines .art img{display:block;width:100%;height:100%;object-fit:cover}
+#sardines .sg{min-width:0}
+#sardines .sg-cap{margin:18px 4px 12px;font-size:15px;color:#cfe6f5}
+#sardines .sg-row{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}
+#sardines .sg-row button{padding:0;border:0;border-radius:12px;overflow:hidden;background:none;cursor:pointer;opacity:.72;outline:2px solid transparent;outline-offset:2px;transition:opacity .2s}
+#sardines .sg-row button:hover{opacity:1}
+#sardines .sg-row button[aria-pressed=true]{opacity:1;outline-color:#7fd4ff}
+#sardines .sg-row button:focus-visible{opacity:1;outline-color:#fff}
+#sardines .sg-row img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+@media(max-width:600px){#sardines .sg-row{grid-template-columns:repeat(3,minmax(0,1fr))}}
 #sardines .chips li,#sardines .sys-grid button,#sardines .gdd-bar button,#sardines .gdd-bar a{border-radius:999px}
 #sardines .sys-grid button{border-radius:22px;background:#bfeaff10;border-color:#bfeaff30}
 #sardines .feats li::before{border-radius:50%;background:#7fd4ff}
@@ -1329,8 +1341,9 @@ document.querySelectorAll('.gal').forEach(g=>{const row=g.querySelector('.phones
 });
 document.getElementById('toolCard').innerHTML=`${cover(tool,'Certificate generator workflow')}<div><h3>${tool.title}</h3><p>${tool.text}</p>${linkRow(tool.links)}</div>`;
 
-/* Sardines art: a school of fish in a swirl */
-{const g=document.getElementById('fish');let h='';for(let i=0;i<46;i++){const a=i*2.4,r=18+i*1.6,x=200+Math.cos(a)*r*1.5,y=140+Math.sin(a)*r*.75,d=(a+Math.PI/2)*180/Math.PI;h+=`<g transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${d.toFixed(0)})"><path d="M-7 0 q7 -4 14 0 q-7 4 -14 0z" fill="#cfe3ea"/><path d="M-7 0 l-5 -3 v6z" fill="#cfe3ea"/></g>`}if(g)g.innerHTML=h}
+/* Sardines images: the thumbnails switch the main picture */
+{const g=document.getElementById('sardinesGal'),im=g.querySelector('.art img'),cap=g.querySelector('.sg-cap'),bs=g.querySelectorAll('.sg-row button');
+ bs.forEach(b=>b.addEventListener('click',()=>{im.src=b.dataset.src;im.alt=b.dataset.alt;cap.textContent=b.dataset.cap;bs.forEach(o=>o.setAttribute('aria-pressed',o===b))}))}
 /* Light C# highlighting for the MYana code viewer */
 const esc=t=>t.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
 const KW=/\b(public|private|static|readonly|class|void|bool|float|int|double|if|else|for|return|new|continue|in|is|and|or|var|null|true|false|switch|case|break|using|namespace|yield|out|while|foreach|var|this)\b/g;
